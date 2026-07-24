@@ -21,9 +21,9 @@ jobs:
 
       - name: Build Docker image
         run: |
-          docker build -f dockerfile -t pavanshingane/final_repo_for_utility:latest .
+          docker build -f dockerfile -t pavanshingane/second_repo_for_utility:latest .
 
       - name: Push Docker image
         run: |
-          docker push pavanshingane/final_repo_for_utility:latest
+          docker push pavanshingane/second_repo_for_utility:latest
           
